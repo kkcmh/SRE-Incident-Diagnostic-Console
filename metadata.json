@@ -1,0 +1,6 @@
+{
+  "name": "SRE Incident Diagnostic Console",
+  "description": "A high-performance operations dashboard that parses alert IDs and aggregates diagnostic telemetry from ServiceNow and Confluence with real-time AI root-cause analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
